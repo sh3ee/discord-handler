@@ -1,5 +1,5 @@
 const { ApplicationCommandType } = require('discord.js');
-/** @type {import('../lib/types/index.ts').SlashCommand} */
+/** @type {import('#types').SlashCommand} */
 
 module.exports = {
   name: 'Avatar',

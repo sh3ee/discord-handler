@@ -1,4 +1,4 @@
-/** @type {import('../lib/types/index.ts').MessageCommand} */
+/** @type {import('#types').MessageCommand} */
 
 module.exports = {
     alias: ['ping'],

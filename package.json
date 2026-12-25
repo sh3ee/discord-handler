@@ -13,5 +13,8 @@
   "dependencies": {
     "discord.js": "^14.25.1",
     "glob": "^11.0.2"
+  },
+  "imports": {
+    "#types": "./src/lib/types/index.ts"
   }
 }

@@ -1,6 +1,6 @@
 const { Events, EmbedBuilder } = require('discord.js');
 const { clientPrefix } = require('../lib/config.json');
-/** @type {import('../lib/types/index.ts').Event} */
+/** @type {import('#types').Event} */
 
 module.exports = {
     name: 'onMessage', event: Events.MessageCreate, once: true,

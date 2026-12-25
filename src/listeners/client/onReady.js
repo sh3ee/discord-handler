@@ -2,7 +2,7 @@ const { print } = require('../../lib/functions/common.js');
 const { Events } = require('discord.js');
 const { AppMessages, AppSlashCommands } = require('../../lib/functions/application-ecs-loader.js')
 const { setTimeout: sleep } = require('node:timers/promises');
-/** @type {import('../../lib/types/index.ts').Event} */
+/** @type {import('#types').Event} */
 
 module.exports = {
   name: 'onReady', event: Events.ClientReady, once: true,

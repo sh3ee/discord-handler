@@ -1,5 +1,5 @@
 const { Events, EmbedBuilder } = require('discord.js');
-/** @type {import('../lib/types/index.ts').Event} */
+/** @type {import('#types').Event} */
 
 module.exports = {
     name: 'onInteraction', event: Events.InteractionCreate, once: true,
